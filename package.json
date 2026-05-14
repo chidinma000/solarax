@@ -1,0 +1,19 @@
+{
+  "name": "solara",
+  "private": true,
+  "scripts": {
+    "dev": "turbo run dev",
+    "dev:contracts": "pnpm --filter contracts dev",
+    "dev:frontend": "pnpm --filter frontend dev",
+    "build": "turbo run build",
+    "build:contracts": "pnpm --filter contracts build",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "test:integration": "pnpm --filter contracts test:integration",
+    "format": "turbo run format"
+  },
+  "devDependencies": {
+    "turbo": "latest"
+  },
+  "packageManager": "pnpm@9.15.9"
+}
